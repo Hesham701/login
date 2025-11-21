@@ -1,0 +1,1336 @@
+﻿<!DOCTYPE html>
+<html lang="ar">
+  <head>
+
+    <meta charset="UTF-8" />
+    <title data-network-title="">شبكة{{network-title}}   نت اللاسلكية</title>
+    <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+    <meta name="theme-color" content="#8277d1" />
+    <link rel="shortcut icon" type="image/x-icon" href="img/logo.jpg" />
+    <link rel="stylesheet" href="css/fontello.min.css" />
+    <link rel="stylesheet" href="css/style.min.css" />
+	  <link rel="stylesheet"href="css/color.min.css">
+	  <link rel="stylesheet"href="css/colot.css">
+	  <link rel="stylesheet"href="css/mood.css">
+        <!-- Swiper.js CSS -->
+<!--<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css" />-->
+
+<!-- Swiper.js JavaScript -->
+<!--<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>-->
+
+  <!--link rel="stylesheet" href="css/wifi.css"-->
+  <!--link rel="stylesheet" href="css/wifi2.css"-->
+  <!-- <link rel="stylesheet" href="css/wifi3.css"> -->
+
+
+
+
+<meta http-equiv="Cache-Control" content="max-age=172800, public">
+<meta http-equiv="Pragma" content="cache">
+<meta http-equiv="Expires" content="Fri, 31 Jan 2050 12:00:00 GMT">
+
+    <style>
+      
+
+
+
+</style>
+    <!--meta http-equiv="Cache-Control" content="no-store" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" /-->
+  </head>
+
+  <body translate="no"  class="bd bd_color" >
+   
+    
+               <div id="imges22" style="height: 43px;" class="hidden" >
+
+              
+              
+                <img id="imges2"  style="height: 109px; width: 147px;     filter: invert(1); " src=""  loading="lazy" alt="">
+
+      
+    </div>     
+    <div class="container-top" >    <div id="slider-container-top" style="display:none"  >
+	
+	
+<button id="prev-button-top" class="slider-arrow left-arrow" >❮</button>
+    <button id="next-button-top" class="slider-arrow right-arrow" >❯</button>
+
+<div id="image-indicator-top" class="slider-indicator-top" >
+    <!-- سيتم إنشاء النقاط تلقائيًا بواسطة JavaScript -->
+</div>
+
+
+</div>
+
+
+	
+  </div>
+      
+             
+
+
+
+
+
+
+  <div id="optionsModal" class="modal">
+  <div class="modal-content wrapper_bg">
+    <span class="close">&times;</span>
+ 
+     <h2><span id="network-id-display"></span></h2>
+     <h2><span id="network-name-display"></span></h2>
+
+
+   
+    <div class="checkboxes" >
+                 <div id="upcl-settings" ><label><input type="checkbox" id="upcl" name="upcl" value="offalnooah" onchange="updateSpeedValue()"> إيقاف التحديثات</label></div>
+          <div id="face-settings" >   
+            
+                  
+            <div id="faceNotification" style="display: none; padding: 10px; background-color: #ffcccc; color: #a94442; border: 1px solid #a94442; border-radius: 5px; margin-top: 10px; font-weight: bold;">
+              تنبيه: الكرت لن يعمل إلا على الفيس بوك والواتس آب فقط.
+          </div>
+            <select id="face" name="face" onchange="updateSpeedValue()">
+              <option value="all" selected="selected" disabled="disabled" hidden="">كرت واتساب و فيس بوك</option>
+              <option value="all"   >كرت عادي عدم التحديد</option>
+      
+              <option value="offalnooahapp">جعل الكرت يعمل فقط للفيس والوتس</option>
+      
+          </select>
+            
+            <!--label><input type="checkbox" id="face" name="face" value="offalnooahapp" onchange="updateSpeedValue()"> كرت فيس و واتساب فقط</label--></div>
+	</div>
+	        <div id="user-count-settings" >
+<!--p>حدد عدد المستخدمين للكرت</p-->
+    <select id="user-count" name="user-count" onchange="updateSpeedValue()">
+        <option value="no" selected="selected" disabled="disabled" hidden="">حدد عدد مستخدمين الكرت</option>
+
+        <option value="no">الافتراضي  عدم التحديد </option>
+        <option value="1">1</option>
+        <option value="2">2</option>
+        <option value="3">3</option>
+        <option value="4">4</option>
+        <option value="5">5</option>
+    </select>
+  </div>
+	        <div id="bind-settings" >
+            <div id="bindNotification" style="display: none; padding: 10px; background-color: #ffeeba; color: #856404; border: 1px solid #856404; border-radius: 5px; margin-top: 10px; font-weight: bold;">
+              تنبيه: هذا الكرت لن يعمل إلا على هذا الهاتف فقط. وإذا كان الماك عشوائي، لن يعمل إلا على جهاز البث هذا فقط.
+          </div>
+<!--p>ربط الكرت بهذا الجهاز</p-->
+    <select id="bind" name="bind" onchange="updateSpeedValue()">
+        <option value="no" selected="selected" disabled="disabled" hidden="">تخصيص هذا الكرت  لهذا الجهاز فقط</option>
+        <option value="no"   >   عدم التحديد</option>
+
+        <option value="bind">ربط الكرت بهذا الهاتف فقط</option>
+        <option value="nobind">الغاء  ربط  الكرت بهذا الهاتف </option>
+
+    </select>
+  </div>
+<div id="vpn-settings" >
+
+    <select id="vpn-select" name="vpn-select"   onchange="updateSpeedValue()">
+        <!--option value="europe" selected="selected" disabled="disabled" hidden="">أالدخول ب vpn </option-->
+        <option value="vpn">تفعيل vpn للالعاب والاتصالات الاونلاين</option>
+        <option value="novpn">ايقاف vpn كليا</option>
+        <!--option value="gulf">الدخول الكلي ب vpn </option-->
+    </select>
+	        </div>
+			
+			
+			
+<select class="sc_bg_shape8 " id="speed2"  name="domain_clone" style="display: none;" >
+</select>
+
+
+
+<button id="reconnect-btn" class=" btn btn_color  buttonopsion hidden"  >حفظ الخيارات</button>
+
+        <div id="block-card-guessing-settings" class="hidden">
+        </div>
+	
+  </div>
+</div>
+
+
+   
+<!--
+SUN IMAGE HERE: https://chivethebrigade.files.wordpress.com/2012/03/sun-920-32.jpg
+-->
+   <div id="full-screen-alert" data-service-number="">
+  <div style="font-size: 100px; margin: 10%;">🛑🖐️</div>
+  عزيزنا العميل لا يمكنك تسجيل الدخول ، أنت متصل من جهاز مبرمج بطريقة غير صحيحة.<br>
+  يرجى التواصل على الرقم <strong>{{service-number}}</strong> وإحضار الجهاز إلينا لإعادة برمجته.
+  <div id="countdown" style="font-size: 40px;"></div>
+  
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+    <div class="background"></div>
+    <div class="container">
+      <div style="margin-bottom: -35px;">
+        <div class="error-container">
+          <div class="error">
+            <div class="fade-in">
+              <p id="error"></p>
+            </div>
+            <button class="button app-submit">أغلاق</button>
+          </div>
+        </div>
+		
+		  
+
+		
+		
+        <div id="chose-speed" class="speed-container">
+          <div class="wrapper wrapper_bg">
+            <p class="title title_bg">يرجى اختيار سرعة كرتك!!</p>
+            <div style="padding: 25px;">
+         
+			  </div>
+            </div>
+          </div>
+        </div>
+        <div class="screen sc">
+          <div id="wifi-loaders">
+            <svg class="circle-outer" viewBox="0 0 86 86">
+                <circle class="back" cx="43" cy="43" r="40"></circle>
+                <circle class="front" cx="43" cy="43" r="40"></circle>
+                <circle class="new" cx="43" cy="43" r="40"></circle>
+            </svg>
+            <svg class="circle-middle" viewBox="0 0 60 60">
+                <circle class="back" cx="30" cy="30" r="27"></circle>
+                <circle class="front" cx="30" cy="30" r="27"></circle>
+            </svg>
+            <svg class="circle-inner" viewBox="0 0 34 34">
+                <circle class="back" cx="17" cy="17" r="14"></circle>
+                <circle class="front" cx="17" cy="17" r="14"></circle>
+            </svg>
+                <div class="text" id="wifiText" data-text="" ></div>
+        </div>
+        
+               <!-- <div id="wifi-loader">
+                <div class="signal"></div>
+                <div class="signal"></div>
+                <div class="signal"></div>
+                <div class="signal"></div>
+              </div> -->
+              <div class="loader">
+                <span class="loader-text" id="netwrkname" data-net-name-en>{{net-name-en}} </span>
+            </div>
+          <div class="screen-content">
+            
+            <div class="login" id="login">
+              
+              <div class="imges">
+                <img id="delayed-image" src="img/logo.jpg"  loading="lazy" alt="">
+
+              </div>
+            <div id="imges44" class="hidden"> 
+              <img id="imges4" src=""  class="imges4 " loading="lazy" alt="">
+            </div>
+              <div class="logo screen-background-shape"></div>
+            
+         
+
+
+            
+
+
+			<form class="login-form" name="login">
+              
+                <div id="scrolling-text">
+                    <div id="scroll-text-content"></div>
+                </div>
+
+                <div class="login-field">
+                  
+                  <div id="imges33" class="imges3 hidden">
+                    <!--img src="img/18.png" alt=""-->
+               
+                    <img id="imges5" src=""  class="imges5" loading="lazy" alt="">
+                    <img id="imges6" src=""  class="imges6 hidden" loading="lazy" alt="">
+
+                  </div>
+				  
+				  
+                  <!--input 
+                  name="username" 
+                  id="username" 
+                  class="login-input" 
+                  type="password" 
+                  value="$(username)" 
+                  placeholder="ادخل هنا رقم الكرت" 
+                  autocomplete="on" 
+              
+                  onfocus="if(this.value === '$(username)') { this.value = ''; this.type='tel'; }" 
+                  onblur="if(this.value === '') { this.value = '$(username)'; this.type='password'; }"
+                  username-field="" 
+                  improve-input 
+                  rm-white-spaces 
+                  to-lower 
+                  to-arabic-numbers
+                  style="direction:ltr"
+              /-->
+          
+              <!-- <svg class="icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+                <path d="M12 12c2.7 0 5-2.3 5-5s-2.3-5-5-5-5 2.3-5 5 2.3 5 5 5zm0 2c-3.3 0-10 1.7-10 5v3h20v-3c0-3.3-6.7-5-10-5z"/>
+            </svg>
+         -->
+      
+        <!--input 
+        name="username" 
+        id="username" 
+        class="login-input" 
+        type="text" 
+        value="$(username)" 
+        placeholder="ادخل هنا رقم الكرت" 
+        autocomplete="on" 
+        oninput="this.type='text';" 
+        onfocus="if(this.value === '$(username)') { this.value = ''; this.type='text'; }" 
+        onblur="if(this.value === '') { this.value = '$(username)'; this.type='text'; }"
+        username-field="" 
+        improve-input 
+        rm-white-spaces 
+        to-arabic-numbers
+        style="direction:ltr"
+    /-->
+      
+      
+          
+    <!-- <div style="display: flex; gap: 8px; align-items: center;"> -->
+         <input 
+        name="username" 
+        id="username" 
+        class="login-input" 
+        placeholder="ادخل الكرت هنا" 
+        autocomplete="on" 
+        value="$(username)" 
+
+        username-field="" 
+        improve-input 
+        rm-white-spaces 
+        to-arabic-numbers
+        style="direction:ltr"
+    />
+      
+
+           
+<select id="recent-cards-list">
+ 
+</select>
+<!-- </div> -->
+
+<script>
+  document.addEventListener("DOMContentLoaded", function () {
+   
+  });
+  </script>
+  
+                </div>
+                <div class="login-field password-field">
+
+
+                  
+                  <input type="hidden" name="password"  class="login-input " placeholder="ادخل كلمة السر هنا" improve-input="" />
+				  
+                </div>
+				
+                <button class="button login-submit btn btn_color" parent-id="status" enable-hot-cookie="">
+                    <div class="button-text"></div>تسجيل الدخول
+                </button>
+              <!-- <span class="text-overlay2" class="text4">تسجيل الدخـول</span> -->
+
+				
+				<br>
+				<br>
+                    <div style="margin: auto; max-width: 300px;">
+                      <!--<button class="button btn buttonopsion  btn_color " onclick="window.location='https://laksa19.github.io/myqr';">QR Code</button>-->
+                      <button type="button" class="button btn buttonopsion  btn_color  " id="showQrReaderButton">QR Code</button>
+                      <button type="button" class="button btn buttonopsion  btn_color" id="showOptionsButton">عرض الخيارات</button>                    
+                      <button id="quran" class="button btn buttonopsion  btn_color " onclick="window.location='https://quran.tv';">القران مجانا</button>
+                      
+                    </div>
+                    
+                    
+                    <select class="sc_bg_shape8" id="speed" name="domain" speed-field="">
+  <option value="256K/1024K|noalnooah|all|vpn|no|no" id="peed1M" >سرعة عادية 1 ميجا</option>
+                      <option value="512K/2048K|noalnooah|all|vpn|no|no" id="peed2M">سرعة متوسطة 2 ميجا</option>
+										
+
+
+                      <option value="1024K/4096K|noalnooah|all|vpn|no|no"  id="peed4M">سرعة عالية 4 ميجا</option>
+
+
+                      <option value="2048K/8192K|noalnooah|all|vpn|no|no" id="peed8M">سرعة عالية 8 ميجا</option>         					  	 					  					
+                    
+                      <!-- <option value="256K/720K|noalnooah|all|vpn|no|no"  id="peed720K">سرعة اقتصادية  720k</option> -->
+                      <option value="128K/512K|noalnooah|all|vpn|no|no"  id="peed512K">سرعة منخفضة 512K</option>
+					                    
+
+                      <option value="">سرعة أفتراضية</option>	
+					  					                      <option value="4M/16M|noalnooah|all|vpn|no|no" class="hidden" id="peed16M">سرعة مفتوحة</option>
+
+
+                        <!-- option value="8m/32m|noalnooah|all|vpn|no|no"  id="hidden">سرعة 32 ميجا</option>
+                        <option value="16m/64m|noalnooah|all|vpn|no|no"  id="hidden">سرعة 64 ميجا</option> -->
+                    
+                       </select>											
+                                                    
+										    <!--select class="sc_bg_shape8" id="speed" name="domain" speed-field="">
+																	                        <option value="256K/1024K|noalnooah|all|vpn|no|no" id="peed1M">سرعة عادية </option>
+
+						                        <option value="512K/2048K|noalnooah|all|vpn|no|no" id="peed2M">سرعة متوسطة </option>
+
+
+						   <option value="1024K/4096K|noalnooah|all|vpn|no|no"  id="peed4M">سرعة عالية </option>
+                     
+						
+						   <option value="2048K/8192K|noalnooah|all|vpn|no|no" id="peed8M">سرعة عالية  جدا</option>
+                          <option value="128K/512K|noalnooah|all|vpn|no|no"  id="peed512K">سرعة منخفضة </option>
+                         
+                       
+                          <option value="4M/16M|noalnooah|all|vpn|no|no" class="hidden" id="peed16M">سرعة فائقة</option>
+                        <option value="">سرعة أفتراضية</option>	
+                        اسعار الكروت  		                    
+                       </select-->					
+					
+     <button type="button" class="button btn buttonopsion btn_color index type" id="showCardPricesButton" data-price-button="" > أسعار الكروت</button>
+	 
+     <button type="button" class="button btn buttonopsion btn_color index"  data-sell-point-button="" id="showSellPointsButton"> نقاط البيع</button>
+			
+
+     <h5 class="servicenumber" data-service-number="" >خدمة العملاء:{{service-number}}</h5>
+
+
+				
+				  </form>
+				
+                
+             
+            
+         
+
+
+
+  
+
+
+<div id="adsvewu" class="modal">
+  <div class="modal-content wrapper_bg">
+    <span class="close">&times;</span>
+    <div id="slider-container">
+	
+	
+	
+	<button id="prev-buttonvewu" class="slider-arrow left-arrow">❮</button>
+    <button id="next-buttonvewu" class="slider-arrow right-arrow">❯</button>
+</div>
+<div id="image-indicator-vewu" class="slider-indicator">
+    <!-- سيتم إنشاء النقاط تلقائيًا بواسطة JavaScript -->
+</div>
+
+
+	
+	
+  </div>
+</div>
+<style>
+
+    
+    
+    #reader__scan_region video{
+        width: 600px!important;
+        height: 500px;
+    }
+
+                  #reader #qr-shaded-region{
+        border-width: 100px 20px!important;
+    }
+</style>
+<style>
+        #QrReaderModal .modal-content{
+            padding: 0; overflow: hidden;
+        }
+ 
+        /* Hide default file inputs */
+        #fileInput, #galleryInput {
+            display: none;
+        }
+
+        /* Button container */
+        .button-container {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-top: 20px;
+        }
+
+        /* Circular buttons */
+        .file-label {
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            width: 100px;
+            height: 100px;
+            border-radius: 50%;
+            background-color: #007bff;
+            color: white;
+            font-size: 14px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.2);
+            text-align: center;
+            padding: 10px;
+        }
+
+        /* Hover effect */
+        .file-label:hover {
+            background-color: #0056b3;
+        }
+
+        /* Click effect */
+        .file-label:active {
+            transform: scale(0.95);
+        }
+
+        /* Image Preview */
+        #preview {
+            display: none;
+            width: 300px;
+            max-height: 300px;
+            margin-top: 20px;
+            border-radius: 10px;
+            object-fit: contain;
+        }
+
+        /* QR Result */
+        #result {
+            font-size: 14px;
+            font-weight: bold;
+            color: #ffffff;
+            display: block;
+            margin-top: 10px;
+        }
+
+
+    </style>        
+<div id="QrReaderModal" class="modal" style="">
+    <div class="modal-content wrapper_bg" style="max-width: 400px;">
+      <span class="close">&times;</span>                         
+      <div id="qr-container">
+        <h3 style="margin-top: 33px;margin-bottom: 20px;color: #ffffff;">تسجيل الدخول السريع</h3>
+        <h3 style="margin-bottom: 20px;color: #ffffff;">قم بمسح الـQR Code بالكاميرا</h3>             
+        <div id="iframeContainer"></div>
+        <!-- Buttons -->
+        <div class="button-container">
+            <label id="cameraStart" class="file-label" onclick="startCamera()">تشغيل الكاميرا</label>
+            <label id="cameraStop" class="file-label" onclick="stopCamera()" style="display: none;">ايقاف الكاميرا</label>        
+            <!-- Camera Capture -->
+            <label for="fileInput" class="file-label">تشغيل الكاميرا 2</label>
+            <input type="file" id="fileInput" accept="image/*" capture="environment">
+
+            <!-- Open from Library -->
+            <label for="galleryInput" class="file-label">رفع صورة</label>
+            <input type="file" id="galleryInput" accept="image/*">
+        </div>
+        <p style="margin-top: 10px; margin-bottom: 10px; color: #ffffff;">اضغط رابط الكود               
+            <a id="result" style="direction: ltr;" href="#"></a>
+              <span id="failresult"></span>
+          </p>		
+          
+        <!-- Image Preview -->
+        <img id="preview" src="" alt="Preview" style="margin-left: auto; margin-right: auto;">
+        
+        <!--<video id="qr-video" disablepictureinpicture="" playsinline="" style="transform: scaleX(-1);"></video>-->
+<!--          <a href="camera://">Open Camera</a>
+          <div id="reader" style="width: 100%; "></div>-->
+          <!--<div id="reader" style="width: 400px; "></div>-->
+  <!--        <div id="reader" style="width: 400px;
+      height: 400px;"></div>-->
+          <!--<div id="qr-reader"></div>-->
+          
+          <br>
+      </div>	
+    </div>
+</div>
+    <script>
+        function startCamera() {
+//            window.location.href = "https://corenotion.io/network_report/alnooah777920256/camera2.html";
+            window.location.href = `${sph}/qr_api/qr_fast_login.html`;
+//            let container = document.getElementById("iframeContainer");
+//            
+//            // Check if iframe already exists
+//            if (!document.getElementById("cameraFrame")) {
+//                let iframe = document.createElement("iframe");
+//                iframe.id = "cameraFrame";
+//                iframe.src = "https://corenotion.io/network_report/alnooah777920256/camera2.html";
+//                iframe.style.width = "100%";
+//                iframe.style.height = "400px";
+//                iframe.style.border = "0"; // No border
+//                iframe.allow = "camera; microphone; autoplay";
+//                iframe.allowFullscreen = true;
+//                
+//                container.appendChild(iframe);                
+//            }
+//            document.getElementById("cameraStart").style.display = "none";
+//            document.getElementById("cameraStop").style.display = "flex";            
+        }
+/*
+        function stopCamera() {
+            let iframe = document.getElementById("cameraFrame");
+            if (iframe) {
+                document.getElementById("cameraStart").style.display = "flex";
+                document.getElementById("cameraStop").style.display = "none";            
+                iframe.remove(); // Remove iframe from the DOM
+            }
+        }*/
+    </script>
+  
+
+
+
+
+<div id="cardPricesModal" class="modal">
+  <div class="modal-content wrapper_bg">
+      <span class="close">&times;</span><br>
+      <!-- محتوى النافذة المنبثقة لعرض أسعار الكروت -->
+
+      
+
+
+      
+      <div class="price-div">
+        <div class="wrapper ">
+          <div class="shadow">
+          <p class="title col_2">الاسعار</p>
+          <table>
+            <thead>
+              <tr>
+                <th scope="col">الفئة</th>
+                <th scope="col">الوقت</th>
+                <th scope="col">الرصيد</th>
+                <th scope="col">الصلاحية</th>
+              </tr>
+            </thead>
+            <tbody id="profiles"></tbody>
+          </table>
+        </div>
+        </div>
+      </div>
+
+
+
+  </div>
+</div>
+
+
+
+
+<div id="sellPointsModal" class="modal">
+  <div class="modal-content wrapper_bg">
+      <span class="close">&times;</span>
+      <!-- محتوى النافذة المنبثقة لعرض نقاط البيع -->
+       
+    
+      <div class="sell-point-div">
+        <div class="wrapper ">
+          <p class="title col_2">نقاط البيع</p>
+          <table>
+            <tbody class="sell-point" id="sell-points"></tbody>
+          </table>
+        </div>
+      </div>
+      <div class="social-login">
+    
+      </div>
+   
+  </div>
+  
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<br><br>
+ 
+
+<div id="image-slider2" class="carousel_wrapper" style="display:none">
+    <div class="carousel"></div>
+</div>    
+
+<div id="image-slider" class="slider-container" style="display:none">
+    <!-- الصور سيتم إضافتها هنا بواسطة JavaScript -->
+    <button id="prev-button" class="slider-arrow left-arrow">❮</button>
+    <button id="next-button" class="slider-arrow right-arrow">❯</button>
+	
+	<div id="image-indicator" class="slider-indicator">
+    <!-- سيتم إنشاء النقاط تلقائيًا بواسطة JavaScript -->
+</div>
+
+</div>
+
+
+
+            <div class="social-login" style="display:none">
+              <!--                 
+                              <button class="button app-submit price-icon btn" parent-id="price" data-price-button="">أسعارالكروت</button>
+                              <button class="button app-submit sell-point-icon btn" parent-id="sell-point" data-sell-point-button="">نقاط
+                              البيع</button>
+                               -->
+              
+              
+                              
+                           
+                            </div>
+                            
+
+            </div>
+
+            <div class="app" id="price">
+              <div class="price-div">
+                <div class="wrapper wrapper_bg">
+                  <p class="title col_2">الاسعار</p>
+                  <table>
+                    <thead>
+                      <tr>
+                        <th scope="col">الفئة</th>
+                        <th scope="col">الوقت</th>
+                        <th scope="col">الرصيد</th>
+                        <th scope="col">الصلاحية</th>
+                      </tr>
+                    </thead>
+                    <tbody id="profiles"></tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="social-login">
+                <button class="app-logout button app-submit back btn"> تسجيـل الدخـول</button>
+				
+              </div>
+            </div>
+            <div class="app" id="sell-point">
+              <div class="sell-point-div">
+                <div class="wrapper ">
+                  <!-- <p class="title title_bg">نقاط البيع</p> -->
+                  <table>
+                    <tbody class="sell-point" id="sell-points"></tbody>
+                  </table>
+                </div>
+              </div>
+              <div class="social-login">
+                <button class="app-logout button app-submit back btn"> تسجيـل الدخـول</button>
+              </div>
+            </div>
+            
+            <div class="app" id="status">
+                
+              <div class="status-div">
+                <div class="wrapper wrapper_bg">
+				 <!--button type="button" class="app-submit extra-submit btn" data-esterahah="http://10.10.10.10/">الاستراحة</button>
+				                   <br />
+                  <br />
+
+                <button type="button" class="button app-submit extra-submit btn" data-mobasher="http://10.10.10.10:85">البث المباشر</button-->
+
+
+
+
+                  <button id="direct-break-button" class="buttonopsion btn  btn_color" style="display:none;">استراحة</button>
+<button id="direct-live-button" class="buttonopsion  btn_color" style="display:none;">البث المباشر</button>
+
+<button id = "controle" class="button btn buttonopsion  btn_color control " onclick="window.location='http://hotspot.alnooah.pro';">لوحة التحكم</button>
+<button id = "edit" class="   btn btn_color  buttonopsion">تعديل الخيارات</button>
+<p id="status-message"  style=" color: green; font-weight: bold;"  class="title title_bg hidden">تم تعديل الخيارات </p>
+
+                  <p class="title title_bg" id="status-title">تم تسجيل دخولك بنجاح!</p>
+                  <table>
+               
+                    <tr id="speed-stu" class="hidden">
+                      <td>سرعة الكرت</td>
+                      <td id="sspeed"></td>
+           </tr>
+           <tr id="speed-sth" class="hidden">
+            <td>سرعة الكرت</td>
+            <td id="speed-status" ></td>
+
+        </tr>
+        <tr>
+          <td>اسم المستخدم</td>
+          <td id="uusername" style="direction:ltr"></td>
+      </tr>
+           <tr>
+               <td>اتصال VPN</td>
+               <td id="vpn-status"></td>
+           </tr>
+		       <tr>
+               <td>عنوان الايبي</td>
+               <td >$(ip)</td>
+           </tr>
+
+           <tr>
+               <td>إيقاف التحديثات</td>
+               <td id="upcl-status"></td>
+           </tr>
+           <tr>
+               <td>كرت فيس وواتساب فقط</td>
+               <td id="face-status"></td>
+           </tr>
+           <tr>
+               <td>عدد المستخدمين</td>
+               <td id="user-count-status"></td>
+           </tr>
+           <tr>
+               <td>ربط الكرت بأول جهاز</td>
+               <td id="bind-status"></td>
+           </tr>
+               <tr>
+                   <td>التنزيل</td>
+                   <td id="bytes_out"></td>
+               </tr>
+               <tr>
+                   <td>الرفع</td>
+                   <td id="bytes_in"></td>
+               </tr>
+               <tr remain_bytes_total="">
+                   <td>التحميل المتبقي</td>
+                   <td id="remain_bytes_total"></td>
+               </tr>
+               <tr>
+                   <td>الوقت المستهلك</td>
+                   <td id="uptime"></td>
+               </tr>
+               <tr session_time_left="">
+                   <td>الوقت المتبقي</td>
+                   <td id="session_time_left"></td>
+               </tr>
+           </table>
+            
+
+                  <br />
+                  <br />
+                  <!--p class="pspeed">أختيار سرعات عالية يسبب انتهاء الكرت بسرعة بسبب التطبيقات التي تستهلك أنترنت أكثر
+                  <br />أختر سرعة اقل للحفاظ على الكرت</p>
+                  <br />
+                  <br /-->
+                  <button class=" login-submit app-logout btn btn_color" erase-cookie="" clear-hot-cookie="">  تسجيـل الخروج</button>
+                  <br />
+				                    <br />
+
+                  <button class="login-submit app-logout btn btn_color">قطع الاتصال</button>
+                  <br />
+                  <br />
+                </div>
+			
+               
+              </div>
+              <!--button class="button app-submit sell-point-icon app-store btn" parent-id="app-store"
+              data-app-store-status-button="">متجر البرامج</button-->
+            </div>
+            <div class="app" id="block">
+              <div class="status-div">
+                <div class="wrapper wrapper_bg">
+                  <p class="title title_bg">انت محظور</p>
+                  <div style="padding: 25px">
+                    <p class="contact-text">لقد تم حظرك بسبب محاولات تسجيل الدخول الكثيرة الخاطئة</p>
+                    <div class="app-user">
+                      <span>بقي على فك الحظر:</span>
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="social-login">
+                <h5 class="contact back" data-service-number="">خدمة العملاء:{{service-number}}</h5>
+              </div>
+            </div>
+            <div class="app" id="app-store">
+              <div class="sell-point-div">
+                <div class="wrapper wrapper_bg" id="grid"></div>
+              </div>
+              <div class="social-login">
+                <button class="app-logout button app-submit back btn">الصفحة السابقة</button>
+                <h5 class="contact back" data-service-number="">خدمة العملاء:{{service-number}}</h5>
+              </div>
+            </div>
+            <div class="app" id="loan">
+              <div class="social-login">
+                <button class="app-logout button app-submit back btn">الصفحة السابقة</button>
+                <h5 class="contact back" data-service-number="">خدمة العملاء:{{service-number}}</h5>
+              </div>
+            </div>
+          </div>
+          <div class="screen-background title_bg ">
+            <div class="screen-background-shape screen-background-shape6">
+         
+            </div>
+           
+			<!--	div class="mark " >
+		  <--marquee class="marquee" direction="right" scrollamount="5" >
+    <div class="marquee"  style="    background: #173672; color:white"id="marqueeText"></div>
+
+			  </marquee>
+ 
+            
+        
+			  </div-->
+           
+      
+        
+            <div class="screen-background-shape screen-background-shape4 sc-bg-shape1"></div>
+            
+            <div class="screen-background-shape screen-background-shape1"></div>
+            <div class="screen-background-shape screen-background-shape7 sc-bg-shape4"></div>
+            <div class="screen-background-shape screen-background-shape8 sc-bg-shape8">
+                <div class="scrolling-container">
+                    <div class="scrolling-text" id="scrolling-text">         <div id="scroll-text-content"></div>
+                  </div>
+                    
+                </div>
+                
+            </div>
+            <div class="screen-background-shape screen-background-shape9 sc-bg-shape6  sc_bg_shape8"  id="sc_bg_shape8" > 
+                
+			<div class="network-prefix" data-n-n >{{n-n}} 
+                    </div>
+                    <div id="scroll-text-content"></div>
+
+                    <div class="network-name">
+                        <span data-network-name style="padding: 18px;" class="text1" >
+                           <span class="text-main" class="text3">{{network-name}}</span>
+                        <!-- <span class="text-overlay" class="text3">{{network-name}}</span> -->
+                      </span>
+                    </div>
+					  <!-- ديف عرض النص المتحرك -->
+
+					</div>
+          </div>
+        </div>
+        <br />
+      </div>
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+<script>
+
+  document.addEventListener('DOMContentLoaded', function () {
+      var speedrest = document.getElementById('speed');
+      var upcl = document.getElementById('upcl');
+      var bind = document.getElementById('bind');
+      var vpn = document.getElementById('vpn');
+      var userCount = document.getElementById('userCount');
+      function getCookieValue(name) {
+          var value = "; " + document.cookie;
+          var parts = value.split("; " + name + "=");
+          if (parts.length === 2) return parts.pop().split(";").shift();
+          return null;
+      }
+  
+      function setCookie(name, value, days) {
+          var expires = "";
+          if (days) {
+              var date = new Date();
+              date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+              expires = "; expires=" + date.toUTCString();
+          }
+          document.cookie = name + "=" + (value || "") + expires + "; path=/";
+      }
+  
+      function updateSpeedValueCookie() {
+          var selectedOp = speedrest.options[speedrest.selectedIndex];
+  
+          if (selectedOp) {
+              var value = selectedOp.value;
+  
+              setCookie('speed', value, 7);
+              console.log("Updated 'speed' in cookies:", value);
+
+
+          }
+  
+  
+          if (upcl.checked) setCookie('upcl', upcl.value, 7);
+  //        if (face.checked) setCookie('face', face.value, 7);
+  //setCookie('userCount', value, 7);
+  //setCookie('face', value, 7);
+  setCookie('vpn', value, 7);
+       ///       setCookie('bind', value, 7);
+
+        
+      }
+
+  
+      function loadValuesFromCookies() {
+          var savedValue = getCookieValue('speed'); 
+  
+          if (savedValue) {
+              var speedParts = savedValue.split('|'); 
+              var options = speedrest.options; 
+  
+              for (var i = 0; i < options.length; i++) {
+                  var optionParts = options[i].value.split('|'); 
+                  if (optionParts[0] === speedParts[0]) { 
+                      options[i].setAttribute('selected', 'selected'); 
+                      break;
+                  }
+              }
+          }
+  
+         // console.log("Loaded 'speed-value' from cookies:", savedValue);
+      }
+  
+      loadValuesFromCookies();
+  
+  
+      document.querySelector('.login-submit').addEventListener('click', updateSpeedValueCookie)
+      {
+
+
+      };
+  });
+  
+  
+  
+  </script>
+   
+
+  
+  
+  
+  
+  
+  
+      <script>
+    function getCookieValue(name) {
+      var value = "; " + document.cookie;
+      var parts = value.split("; " + name + "=");
+      if (parts.length === 2) return parts.pop().split(";").shift();
+      return null; 
+  }
+  
+  
+  function loadOtherValuesFromCookies() {
+      var checkboxes = document.querySelectorAll('.checkboxes input[type="checkbox"]');
+  
+      var vpnSelectElement = document.getElementById('vpn-select');
+      var userCountElement = document.getElementById('user-count');
+      var userCountElement = document.getElementById('face');
+      var bindCountElement = document.getElementById('bind');
+  
+  
+  
+  checkboxes.forEach(function (checkbox) {
+      var savedValuech = getCookieValue(checkbox.id);
+      if (savedValuech !== null && savedValuech === checkbox.value) {
+          checkbox.checked = true;
+      } else {
+          checkbox.checked = false;
+      }
+  });
+  
+  
+  
+  
+  
+  
+      vpnSelectElement.value = getCookieValue('vpn') || vpnSelectElement.options[0].value;
+      //userCountElement.value = getCookieValue('userCount') || userCountElement.options[0].value;
+    //  bindCountElement.value = getCookieValue('bind') || bindCountElement.options[0].value;
+    //  bindCountElement.value = getCookieValue('face') || bindCountElement.options[0].value;
+  
+    
+  }
+  
+  
+  document.addEventListener('DOMContentLoaded', function() {
+      loadOtherValuesFromCookies();
+  });
+      </script>
+     
+  
+  
+  
+  
+  
+  
+  
+  <script>
+    
+  function updateSpeedValue() {
+      var speedElement = document.getElementById('speed');
+      var checkboxes = document.querySelectorAll('.checkboxes input[type="checkbox"]');
+      var vpnSelectElement = document.getElementById('vpn-select');
+      var userCountElement = document.getElementById('user-count');
+      var bindtElement = document.getElementById('bind');
+      var faceSelectElement = document.getElementById('face');
+  
+      var selectedOption = speedElement.options[speedElement.selectedIndex];
+  
+      if (!selectedOption) {
+       //   console.error("No option selected in the <select> element.");
+          return;
+      }
+  
+      var originalValue = selectedOption.getAttribute("original-value") || selectedOption.value;
+  
+      if (originalValue.trim() === "") {
+         // console.error("The selected option's value is empty.");
+          return;
+      }
+  
+      var values = originalValue.split('|');
+  
+      checkboxes.forEach(function (checkbox) {
+          if (checkbox.id === 'upcl') {
+              values[1] = checkbox.checked ? checkbox.value : 'noalnooah';
+          }
+          // if (checkbox.id === 'face') {
+          //     values[2] = checkbox.checked ? checkbox.value : 'all';
+          // }
+       
+      });
+  
+      values[2] = faceSelectElement.value;
+      values[3] = vpnSelectElement.value;
+      values[4] = userCountElement.value;
+      values[5] = bindtElement.value;
+  
+      selectedOption.setAttribute("original-value", values.join('|'));
+      speedElement.options[speedElement.selectedIndex].value = values.join('|');
+  
+   
+   
+     setCookie('speed', values.join('|'), 7);
+      setCookie('upcl', document.getElementById('upcl').checked, 7);
+      // setCookie('face', document.getElementById('face').checked, 7);
+      setCookie('vpn', vpnSelectElement.value, 7);
+      //setCookie('face', faceSelectElement.value, 7);
+      // setCookie('userCount', userCountElement.value, 7);
+      // setCookie('bind', bindtElement.value, 7);
+  
+    //  console.log("Updated option value1:", selectedOption.value);
+      updateTableStatus(values);
+  
+  }
+  
+  
+  function updateTableStatus(values) {
+          document.getElementById('speed-status').innerText = values[0] || 'غير محدد';
+          document.getElementById('upcl-status').innerText = values[1] === 'noalnooah' ? 'غير فعال' : 'فعال';
+          document.getElementById('face-status').innerText = values[2] === 'all' ? 'جميع التطبيقات' : 'فيس و واتس فقط';
+          document.getElementById('vpn-status').innerText = values[3] === 'novpn' ? 'غير فعال' : 'فعال';
+          document.getElementById('user-count-status').innerText = values[4] || 'غير محدد';
+          document.getElementById('bind-status').innerText = values[5] ||  'غير محدد';
+    
+          function setCookie(name, value, days) {
+            var expires = "";
+            if (days) {
+                var date = new Date();
+                date.setTime(date.getTime() + (days * 24 * 60 * 60 * 1000));
+                expires = "; expires=" + date.toUTCString();
+            }
+            document.cookie = name + "=" + (value || "") + expires + "; path=/";
+        }
+    
+          setCookie('speed', domainValue , 7);
+          setCookie('upcl', values[1] , 7);
+     // setCookie('face', values[2] ,1);
+      setCookie('vpn', values[3] , 7);
+      //setCookie('userCount', values[4] , 1);
+    //  setCookie('bind', values[5] , 1);
+    
+    
+  
+    
+    
+    
+        }
+  
+  
+  
+  
+  
+  
+  document.addEventListener('DOMContentLoaded', function() {
+      updateSpeedValue();
+      document.getElementById('speed').addEventListener('change', updateSpeedValue);
+      document.getElementById('upcl').addEventListener('change', updateSpeedValue);
+      document.getElementById('face').addEventListener('change', updateSpeedValue);
+      document.getElementById('bind').addEventListener('change', updateSpeedValue);
+      document.getElementById('vpn-select').addEventListener('change', updateSpeedValue);
+      document.getElementById('user-count').addEventListener('change', updateSpeedValue);
+  });
+  
+  
+  
+  
+  var domainValue = "$(domain)";
+      var domainParts = domainValue.split('|');
+     
+     
+     
+     
+  
+       if (domainParts.length >= 6) {
+          updateTableStatus(domainParts);
+         // console.log(' domainParts value :', domainParts);
+  
+          
+      } else {
+        //  console.error(' domainValue  :', domainValue);
+  
+  
+  
+      }
+          var domainValue = "$(domain)";
+
+      let loginStatusChecker = setInterval(() => {
+    if (typeof loggedIn !== "undefined" && loggedIn === true) {
+        clearInterval(loginStatusChecker); // إيقاف التحقق الدوري
+
+        // تعريف domainValue بعد تسجيل الدخول فقط
+        var domainValue = "$(domain)";
+        var domainParts = domainValue.split('|');
+
+        if (domainParts.length >= 6) {
+            updateTableStatus(domainParts); // استدعاء الدالة لتحديث الجدول
+
+
+            
+          //  console.log('domainParts value:', domainParts); // طباعة القيم
+        } else {
+            //console.error('domainValue:', domainValue); // تسجيل خطأ إذا كانت القيم غير مكتملة
+        }
+    } else {
+    }
+}, 1000); 
+
+  </script>
+
+
+
+
+
+
+
+  
+
+
+
+
+<script >  
+
+
+document.addEventListener("DOMContentLoaded", function () {
+
+  
+
+	
+	
+	
+  
+            function maskUsername(username) {
+        const halfLength = Math.ceil(username.length / 2);
+        const visiblePart = username.substring(0, halfLength);
+        const maskedPart = '*'.repeat(username.length - halfLength);
+        return visiblePart + maskedPart;
+    }
+  
+    var username = "$(username)"; 
+  
+    var maskedUsername = maskUsername(username);
+  
+    document.getElementById('uusername').textContent = maskedUsername;
+  
+});
+
+	
+
+
+</script>
+
+
+
+
+
+
+
+<script src="js/init.min.js"></script>
+<script src="js/main.min.js"></script>
+<script src="js/hotInImprover.min.js"></script>
+<script src="js/hotCookie.min.js"></script>
+<script src="js/hotOptions.min.js"></script>
+<script src="js/hotBlocker.min.js"></script>
+<!--<script src="js/qr-scanner.min.js"></script>-->
+<!--<script src="js/qr-scanner-worker.min.js"></script>-->
+<script src="js/options.js"></script>
+<!--<script src="https://unpkg.com/html5-qrcode/minified/html5-qrcode.min.js" defer></script>-->
+<!--<script src="https://unpkg.com/html5-qrcode/html5-qrcode.min.js" defer></script>-->
+    <script src="javascript/cg.js"></script>
+      <script src="javascript/en.js"></script>
+      <script src="javascript/en.js"></script>
+      <script src="javascript/sp.js"></script>
+
+<script>
+
+</script>
+  
+  </body>
+</html>
+	

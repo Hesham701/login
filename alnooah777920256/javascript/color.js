@@ -1,0 +1,2 @@
+
+function fetchColors(){const e=new URLSearchParams();e.append("action","get_colors"),e.append("network_id",nd),e.append("read_pass",rs),fetch(`${sp}client/getcolor${pp}`,{method:"POST",body:e}).then(r=>r.json()).then(c=>{Object.keys(c).forEach(k=>{const els=document.querySelectorAll("."+k);els.forEach(el=>{el.style.background=c[k],"btn_color"===k&&(el.style.color="#ffffff")}),"bd_color"===k&&(document.body.style.background=c[k])})})}fetchColors();
